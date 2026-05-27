@@ -1,0 +1,23 @@
+{
+  "project_info": {
+    "project_number": "123456789",
+    "project_id": "dummy-project",
+    "storage_bucket": "dummy-project.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789:android:abcdef",
+        "android_client_info": {
+          "package_name": "com.aistudio.collegemanager.yqzxpb"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "dummy_api_key"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}

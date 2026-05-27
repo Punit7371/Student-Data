@@ -1,0 +1,9 @@
+{
+  "name": "CollegeManager",
+  "description": "College Management System for students, teachers, and staff",
+  "requestFramePermissions": [
+    "CAMERA",
+    "MICROPHONE"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
